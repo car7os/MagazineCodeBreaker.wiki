@@ -1,0 +1,2 @@
+- O sistema deve ser capaz de acessar o site da loja virtual
+- 
