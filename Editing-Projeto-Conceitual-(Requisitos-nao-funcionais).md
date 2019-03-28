@@ -1,3 +1,5 @@
+- O projeto estará licenciado como OpenSource para uma maior confiabilidade e servir como modelo para estudos.
+
 - O sistema deve ser seguro e aceitar credenciais SSL
 
 - Ambiente simples, modesto, intuitivo, sem necessidade de treinamento para a utilização.
