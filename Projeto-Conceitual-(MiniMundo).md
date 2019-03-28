@@ -1,0 +1,3 @@
+Uma empresa solicita que seja desenvolvida uma solução referente ao acesso da Loja Virtual através de uma aplicação para dispositivo móvel, este deve agir como um navegador web, pois a loja virtual é um site e já está funcional e em ambiente de produção.<br>
+
+O aplicativo deve ...
