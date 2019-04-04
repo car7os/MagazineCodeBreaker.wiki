@@ -14,5 +14,7 @@ Este aplicativo é uma produção independente do projeto CodeBreaker, uma forma
 Este projeto foi desenvolvido com o IDE Android Studio, compilador Java OpenJDK através do Sistema Operacional Linux Debian, mantendo a cultura de utilizar sistemas OpenSource para gerar produtos OpenSource, diminuindo os custos operacionais e firmando a cultura OpenSource em todos os projetos da CodeBreaker.
 
 https://www.magazinevoce.com.br/magazinecodebreaker/
+
 https://github.com/codebreaker-projects/MagazineCodeBreaker
+
 http://www.codebreaker.com.br/
