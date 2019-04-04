@@ -33,7 +33,7 @@ https://github.com/codebreaker-projects/MagazineCodeBreaker
 
 ### Recursos
 
-acesso a internet
+Acesso a internet
 
 Acessar endereço do site da loja virtual
 
