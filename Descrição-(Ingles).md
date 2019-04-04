@@ -35,3 +35,9 @@ https://www.magazinevoce.com.br/magazinecodebreaker/
 https://github.com/codebreaker-projects/MagazineCodeBreaker
 
 (translated by google translate)
+
+### Product feature bullets
+
+Access the Internet
+
+Access website address of the virtual store
