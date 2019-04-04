@@ -17,4 +17,6 @@ https://www.magazinevoce.com.br/magazinecodebreaker/
 
 https://github.com/codebreaker-projects/MagazineCodeBreaker
 
+CodeBreaker - Somos especialistas em nossas diversões.
+
 http://www.codebreaker.com.br/
