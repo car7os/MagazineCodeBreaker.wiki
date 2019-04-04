@@ -1,8 +1,4 @@
 ### Descrição Longa (Detalhes do Projeto)
-
-
-### Descrição Curta (Detalhes do Produto)
-
 Magazine CodeBreaker.
 
 O projeto CodeBreaker surgiu da necessidade de aliar experiência e diversão, mais ainda proporcionar material para o uso educacional e servir de base para quem deseja criar seus próprios projetos, por este motivo todos os produtos desenvolvidos serão prioritariamente OpenSource, haverá algumas informações de como foram desenvolvidos, indicando o local para downloads dos nossos código-fonte, deixando claro nossa honestidade e contribuição para os interessados em desenvolver projetos e até mesmo para os nosso clientes que saberão tudo que há por trás dos nossos produtos.
@@ -20,3 +16,17 @@ https://github.com/codebreaker-projects/MagazineCodeBreaker
 CodeBreaker - Somos especialistas em nossas diversões.
 
 http://www.codebreaker.com.br/
+
+### Descrição Curta (Detalhes do Produto)
+
+Magazine CodeBreaker.
+
+O projeto CodeBreaker surgiu da necessidade de aliar experiência e diversão, mais ainda proporcionar material para o uso educacional e servir de base para quem deseja criar seus próprios projetos, por este motivo todos os produtos desenvolvidos serão prioritariamente OpenSource, haverá algumas informações de como foram desenvolvidos, indicando o local para downloads dos nossos código-fonte, deixando claro nossa honestidade e contribuição para os interessados em desenvolver projetos e até mesmo para os nosso clientes que saberão tudo que há por trás dos nossos produtos.
+
+Magazine CodeBreaker é um cadastro realizado na MagazineVocê, qualquer pessoa pode realizar este cadastro e criar sua própria loja virtual, com a segurança dos seus cliente negociarem diretamente com a Magazine Luiza e você receber uma pequena comissão para cada produto vendido em sua página de cadastro no MagazineVocê.
+
+Este aplicativo é uma produção independente do projeto CodeBreaker, uma forma de distribuir o acesso a loja virtual.
+
+https://www.magazinevoce.com.br/magazinecodebreaker/
+
+https://github.com/codebreaker-projects/MagazineCodeBreaker
