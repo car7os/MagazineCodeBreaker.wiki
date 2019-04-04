@@ -1,7 +1,5 @@
 ### Long description
 
-### Short description
-
 Magazine CodeBreaker.
 
 The CodeBreaker project arose from the need to combine experience and fun, plus provide material for educational use and serve as a basis for anyone who wants to create their own projects, so all products developed will be primarily OpenSource, there will be some information on how they were developed , indicating the location for downloads of our source code, making clear our honesty and contribution to those interested in developing projects and even to our customers who will know everything behind our products.
@@ -19,5 +17,21 @@ https://github.com/codebreaker-projects/MagazineCodeBreaker
 CodeBreaker - We specialize in our amusements.
 
 http://www.codebreaker.com.br/
+
+(translated by google translate)
+
+### Short description
+
+Magazine CodeBreaker.
+
+The CodeBreaker project From the next experience and fun, even more material for educational use and serve as the basis for the protection of your projects, for this reason all products developed are primarily OpenSource, there will be some information on how they were developed, doing the local download to download sources, making clear our honesty and contribution to those interested in developed projects and even to our customers who know all this behind our products.
+
+CodeBreaker Magazine is a dedicated magazine in the Magazine, Can you do your registration and publication? Create an account with this partner. You magazine.
+
+This form is a stand-alone version of the CodeBreaker project, a way to distribute access to a virtual store.
+
+https://www.magazinevoce.com.br/magazinecodebreaker/
+
+https://github.com/codebreaker-projects/MagazineCodeBreaker
 
 (translated by google translate)
