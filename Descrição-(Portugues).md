@@ -11,3 +11,6 @@ Magazine CodeBreaker é um cadastro realizado na MagazineVocê, qualquer pessoa 
 
 Este aplicativo é uma produção independente do projeto CodeBreaker, uma forma de distribuir o acesso a loja virtual sem a necessidade dos clientes acessarem o endereço da loja, bastando abrir o aplicativo e realizarem suas compras, para isso o aplicativo simula um navegador de internet, sendo internamente acessando o endereço da loja e disponibilizando os recursos web para que o site não restrinja suas funcionalidades, permitindo o acesso ao JavaScript, criptografia de segurança, funcionando exatamente como um navegador padrão de internet.
 
+Este projeto foi desenvolvido com o IDE Android Studio, compilador Java OpenJDK através do Sistema Operacional Linux Debian, mantendo a cultura de utilizar sistemas OpenSource para gerar produtos OpenSource, diminuindo os custos operacionais e firmando a cultura OpenSource em todos os projetos da CodeBreaker.
+
+
