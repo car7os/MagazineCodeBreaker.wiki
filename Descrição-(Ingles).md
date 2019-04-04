@@ -2,7 +2,7 @@
 
 ### Short description
 
-Magazine CodeBreaker - The commissioned online store.
+Magazine CodeBreaker.
 
 The CodeBreaker project arose from the need to combine experience and fun, plus provide material for educational use and serve as a basis for anyone who wants to create their own projects, so all products developed will be primarily OpenSource, there will be some information on how they were developed , indicating the location for downloads of our source code, making clear our honesty and contribution to those interested in developing projects and even to our customers who will know everything behind our products.
 
