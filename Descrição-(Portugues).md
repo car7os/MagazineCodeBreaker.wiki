@@ -30,3 +30,10 @@ Este aplicativo é uma produção independente do projeto CodeBreaker, uma forma
 https://www.magazinevoce.com.br/magazinecodebreaker/
 
 https://github.com/codebreaker-projects/MagazineCodeBreaker
+
+### Recursos
+
+acesso a internet
+
+Acessar endereço do site da loja virtual
+
